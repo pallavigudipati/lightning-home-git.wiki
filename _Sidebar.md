@@ -1,4 +1,0 @@
-* Hardware
-* ASR
-* Lights
-* App
